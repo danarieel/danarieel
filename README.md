@@ -1,9 +1,5 @@
 # Vitaly Vasilchenko / Виталий Васильченко
 
-[English](#english) | [Русский](#русский)
-
----
-
 ## English
 
 Technical Support Engineer (L1–L2) → moving into infrastructure.
