@@ -1,4 +1,5 @@
-# Vitaly Vasilchenko / Виталий Васильченко
+# Vitaly Vasilchenko 
+# Виталий Васильченко
 
 ## English
 
