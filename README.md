@@ -1,6 +1,6 @@
 # Vitaly Vasilchenko / Виталий Васильченко
 
-**Technical Support L1–L2 → Infrastructure Operations → Linux, Containers, Monitoring & Automation**
+**Technical Support L1–L2 → Infrastructure & Automation**
 
 [Portfolio](https://danarieel.github.io/) · [CV (EN, PDF)](https://danarieel.github.io/vitalyv_cv_en.pdf) · [Резюме (RU, PDF)](https://danarieel.github.io/vitalyv_cv_ru.pdf) · [Email](mailto:qbwrkr@gmail.com) · [Telegram](https://t.me/qbwrkr)
 
