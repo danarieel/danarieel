@@ -1,19 +1,9 @@
 # Vitaly Vasilchenko
 
-**Technical Support L1–L2 → Infrastructure Operations**
+**Technical Support → Infrastructure Operations**
 
-Fintech and SOC background. Building hands-on projects around Linux, containers, monitoring and automation.
+My background is in fintech technical support and SOC monitoring. I enjoy getting to the bottom of technical issues: following evidence through logs, APIs, databases and monitoring instead of guessing.
 
-**Поддержка L1–L2 → инфраструктурные операции**
+These days, I'm focused on Linux, containers, monitoring and automation. I learn by building things, testing them, breaking them and figuring out why they broke. My goal is to grow into infrastructure operations.
 
-Опыт в fintech и SOC. Практические проекты в области Linux, контейнеров, мониторинга и автоматизации.
-
-[Portfolio, experience & CV / Портфолио, опыт и резюме](https://danarieel.github.io/) · [Email](mailto:qbwrkr@gmail.com)
-
-### Selected work / Избранные проекты
-
-- [infra-lab](https://github.com/danarieel/infra-lab) — Self-hosted infrastructure and monitoring lab / Инфраструктурный стенд с мониторингом.
-- [orkestra](https://github.com/danarieel/orkestra) — Local LLM workflow orchestration / Оркестрация workflow с локальными LLM.
-- [chat2ctx](https://github.com/danarieel/chat2ctx) — CLI for chat-export conversion and sensitive-data scanning / CLI для конвертации экспортов диалогов и поиска чувствительных данных.
-
-[More projects, experience and skills / Остальные проекты, опыт и навыки](https://danarieel.github.io/)
+[Portfolio & CV](https://danarieel.github.io/) · [Email](mailto:qbwrkr@gmail.com) · [Telegram](https://t.me/qbwrkr)
